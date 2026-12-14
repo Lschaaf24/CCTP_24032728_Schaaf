@@ -78,7 +78,7 @@ public class EnemyMovement : MonoBehaviour
 
         if(seeker.IsDone()){
             lastPathTargetPos = playerPos;
-            Debug.Log("start path");
+            //Debug.Log("start path");
             seeker.StartPath(pos, playerPos, OnPathComplete);
         }
     }

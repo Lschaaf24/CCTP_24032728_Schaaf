@@ -9,15 +9,15 @@ public class OrcCombat : EnemyCombat
     private EnemyHealthBar enemyHealthBar;
     [SerializeField] private GameObject parryParticle;
     private Animator animator;
-    private Transform player;
+    //private Transform player;
     // Start is called before the first frame update
-    void Start()
+    protected override void Start()
     {
+        base.Start();
         enemyHealthBar = gameObject.GetComponentInChildren<EnemyHealthBar>();
         enemyHealthBar.setMaxHealth(stats.maxHealth);
 
         animator = GetComponent<Animator>();
-        player = GameObject.FindGameObjectWithTag("Player").transform;
     }
 
     // Update is called once per frame

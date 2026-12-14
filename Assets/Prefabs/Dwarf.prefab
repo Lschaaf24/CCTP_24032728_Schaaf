@@ -4853,6 +4853,7 @@ GameObject:
   - component: {fileID: 2102481897017883883}
   - component: {fileID: 6448848695056721560}
   - component: {fileID: 2143421816190644905}
+  - component: {fileID: 5488533409315600771}
   m_Layer: 7
   m_Name: Dwarf
   m_TagString: Player
@@ -5114,6 +5115,19 @@ MonoBehaviour:
   m_DefaultActionMap: 
   m_SplitScreenIndex: -1
   m_Camera: {fileID: 0}
+--- !u!114 &5488533409315600771
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2102481897017883889}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 318cb6e89eebd43389b8aa8a568952df, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Currency
+  CurrencyUI: {fileID: 0}
 --- !u!1 &2669015780898685997
 GameObject:
   m_ObjectHideFlags: 0

@@ -10,8 +10,9 @@ public class SkeletonCombat : EnemyCombat
     public Transform firePoint;
 
     // Start is called before the first frame update
-    void Start()
+    protected override void Start()
     {
+        base.Start();
         enemyHealthBar = gameObject.GetComponentInChildren<EnemyHealthBar>();
         enemyHealthBar.setMaxHealth(stats.maxHealth);
 
@@ -21,8 +22,8 @@ public class SkeletonCombat : EnemyCombat
     // Update is called once per frame
     void Update()
     {
-        GameObject playerObject = GameObject.FindGameObjectWithTag("Player");
-        Transform player = playerObject.transform;
+        //GameObject playerObject = GameObject.FindGameObjectWithTag("Player");
+        //Transform player = playerObject.transform;
         float distanceToPlayer = Vector2.Distance(transform.position, player.position);
 
         if (CanAttack(distanceToPlayer))

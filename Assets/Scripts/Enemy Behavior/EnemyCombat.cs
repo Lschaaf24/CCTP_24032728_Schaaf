@@ -1,6 +1,3 @@
-using System.Collections;
-using System.Collections.Generic;
-using Unity.PlasticSCM.Editor.WebApi;
 using UnityEngine;
 
 public class EnemyCombat : MonoBehaviour
@@ -12,17 +9,26 @@ public class EnemyCombat : MonoBehaviour
     protected bool isDead = false;
     public bool isStunned = false;
 
+    protected Transform player;
 
-    void Start()
+
+    protected virtual void Start()
     {
         health = GetComponent<Health>();
         health.onDeath += onDeath;
+        player = GameObject.FindGameObjectWithTag("Player").transform;
     }
 
     public void onDeath()
     {
         if (isDead) return;
         isDead = true;
+
+        Currency playerCurrency = player.GetComponent<Currency>();
+        if (playerCurrency != null)
+        {
+            playerCurrency.AddMoney(stats.money);
+        }
 
         GetComponent<EnemyMovement>().MovementDeath();
     }

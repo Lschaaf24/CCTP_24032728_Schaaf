@@ -17,3 +17,4 @@ MonoBehaviour:
   attackRange: 1.4
   attackCooldown: 1.5
   knockback: 4
+  money: 20

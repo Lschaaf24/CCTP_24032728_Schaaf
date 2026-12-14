@@ -11,7 +11,6 @@ public class Health : MonoBehaviour
     public GameObject bloodParticle;
     private FollowPlayer cameraShake;
     private Rigidbody2D rb;
-
     public bool isKnockedBack = false;
     public float knockbackDuration = 0.2f;
 
