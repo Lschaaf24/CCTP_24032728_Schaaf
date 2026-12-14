@@ -10,4 +10,5 @@ public class CharacterStats : ScriptableObject
     public float attackRange;
     public float attackCooldown;
     public float knockback;
+    public int money;
 }
