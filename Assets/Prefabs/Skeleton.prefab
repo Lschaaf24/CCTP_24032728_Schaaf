@@ -549,8 +549,8 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.024799388, y: -0.011573156}
-  m_Size: {x: 0.5205483, y: 0.943789}
+  m_Offset: {x: -0.024799388, y: 0.029117864}
+  m_Size: {x: 0.5205483, y: 0.86240697}
   m_Direction: 0
 --- !u!95 &2611264009867652241
 Animator:
@@ -586,12 +586,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f31c2de2160a7425dbd1154b12a0392c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  speed: 2
-  animator: {fileID: 2611264009867652241}
-  detectionRadius: 6
   dead: 0
+  speed: 2
+  detectionRadius: 6
   nextWaypointDistance: 1
-  enemyCombat: {fileID: -4891692499399238422}
+  repathInterval: 0.6
+  repathMinPlayerMove: 0.5
+  enemyLayer:
+    serializedVersion: 2
+    m_Bits: 0
+  seperationRadius: 0.8
+  seperationWeight: 1.5
+  seperationEveryNSteps: 3
+  animator: {fileID: 2611264009867652241}
 --- !u!114 &3832690355493453795
 MonoBehaviour:
   m_ObjectHideFlags: 0

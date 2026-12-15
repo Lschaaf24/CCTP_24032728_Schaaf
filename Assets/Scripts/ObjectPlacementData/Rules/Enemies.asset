@@ -25,3 +25,4 @@ MonoBehaviour:
   enemyCount: 3
   enemyPrefabs:
   - {fileID: 7300217725462879887, guid: dd67ee0af2c304ac8acb8ba5de979cda, type: 3}
+  - {fileID: 7593634337519061737, guid: 7418f7308e1b645e4bdafcceb8d28089, type: 3}
